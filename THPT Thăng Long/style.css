@@ -1,0 +1,222 @@
+body {
+      margin: 0;
+      font-family: Arial;
+      background-color: #f4f6f8;
+      font-size: 1.1em;
+      }
+     
+.slider-text {
+    overflow: hidden;
+    padding: 20px 0;
+    background: linear-gradient(180deg, #0f1c3a 0%, #1A3263 50%, #0f1c3a 100%);
+    border-bottom: 2px solid #81A6C6;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+ .track-text {
+            display: flex;
+            width: max-content;
+            animation: scroll-text 15s linear infinite;
+        }
+ .track-text a {
+            margin: 0 60px;
+            font-size: 24px;
+            font-weight: bold;
+            color: white;
+            text-decoration: none;
+            white-space: nowrap;
+            text-shadow: 0 0 10px rgba(255,255,255,0.3);
+        }
+
+    @keyframes scroll-text {
+      from { transform: translateX(0); }
+      to { transform: translateX(-50%); }
+    }
+
+.slider-img {
+      overflow: hidden;
+      background: #eee;
+      margin: 20px 0;
+    }
+  .track-img {
+      display: flex;
+      width: max-content;
+      animation: scroll-img 10s linear infinite;
+    }
+  .track-img img {
+      width: 500px;
+      height: 300px;
+      object-fit: cover;
+      transition: 0.3s;
+    }
+  .track-img:hover { animation-play-state: paused; }
+    @keyframes scroll-img {
+      from { transform: translateX(0); }
+      to { transform: translateX(-50%); }
+    }
+
+h1 {
+   border: 5px solid #1A3263;
+   text-align: center;
+   margin: 20px;
+   padding: 15px;
+   background-color: #ACBAC4;
+   border-radius: 10px;
+    }
+
+h3 {
+  margin: 20px;
+} 
+    
+nav {
+  text-align: center;
+  padding: 10px;
+  background: #81A6C6;
+    }
+nav ul { padding: 0; list-style: none; }
+nav li { display: inline-block; margin: 5px; }
+nav a {
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+      padding: 10px 20px;
+      border: 1px solid white;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+  nav a:hover { background: #1A3263; }
+
+.timeline {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  margin: 0px 20px;
+}
+
+.line {
+  position: absolute;
+  top: 150px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: #aaa;
+  z-index: 0;
+}
+
+
+.item {
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+
+.pic {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #4f46e5, #06b6d4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  margin: 0 auto;
+  }
+ 
+ .pic:hover{
+ transform: scale(1.15);
+ transition: 0.3s;
+ }
+
+
+.dot {
+  width: 12px;
+  height: 12px;
+  background: #1A3263;
+  border-radius: 50%;
+  position: absolute;
+  top: 145px;
+  left: 45%;
+  z-index: 2;
+}
+
+.year {font-weight: bold; color: #1A3263; margin-bottom: 5px; margin-top: 60px;}
+
+.desc {font-size: 0.9em; background: #f9f9f9; padding: 10px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);}
+
+.btn {
+   display: inline-block;
+   background-color: #1A3263;
+   color: white;
+   padding: 15px 30px;
+   text-decoration: none;
+   border-radius: 10px;
+   font-size: 20px;
+   transition: 0.3s;
+    }
+ .btn:hover { background-color: #7AAACE; transform: scale(1.05); }
+
+   
+.img-grid { text-align: center; display: grid;
+  grid-template-columns: repeat(2, 1fr);}
+.img-grid img { margin: 5px; border-radius: 10px; }
+.img-grid img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.21);
+  transition: 0.3s;
+  }
+
+.clb-container {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+  padding: 50px;
+  padding-bottom: 5px;
+  overflow: hidden;
+  overflow-x: scroll;
+}
+
+.clb {
+  text-align: center;
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.clb img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  transition: 0.3s;
+}
+
+.clb span {
+  display: block;
+  margin-top: 25px;
+  font-size: 14px;
+  font-family: sans-serif;
+}
+
+.clb:hover img {
+  transform: scale(1.15);
+  box-shadow: 0 0 25px rgba(0,0,0,0.3);
+  }
+ 
+.clb:hover {
+ color: var(--color-clb);
+ }
+
+ .nut-home {
+    display: inline-block;
+    padding: 10px 20px;
+    border: 2px solid #355872;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #355872;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.nut-home:hover {
+    background-color: #355872;
+    color: white;
+}
